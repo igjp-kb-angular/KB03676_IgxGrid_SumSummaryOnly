@@ -1,0 +1,7 @@
+<div class="grid-wrapper">
+  <igx-grid #grid1 [data]="data" width="100%" [autoGenerate]="false">
+    <igx-column field="ID" header="ID"></igx-column>
+    <igx-column field="ProductName" header="ProductName"></igx-column>
+    <igx-column field="StockAmount" header="StockAmount" [hasSummary]="true" [summaries]="sumSummary"></igx-column>
+  </igx-grid>
+</div>
